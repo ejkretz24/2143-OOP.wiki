@@ -70,4 +70,27 @@ public:
 		obj = val;
 	};
 }
+```
+
+## Destructors
+
+Destructors are called when an object is destroyed, they are utilized for cleaning up the memory used by the object. They are named the same as the class and are preceded with a ~.
+
+Ex:
+
 ```cpp
+class recipe {
+
+private:
+	int obj;
+
+public:
+
+	recipe() {
+	
+		obj = 0;
+	};
+
+        ~recipe(){};
+}
+```

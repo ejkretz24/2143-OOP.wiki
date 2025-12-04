@@ -15,12 +15,12 @@ private:
 public:
 
 	recipe() {};
-
+        //Creating a setter
 	void setObj(int x) 
 	{
 		obj = x;
 	};
-
+        //Creating a getter
 	int getObj() 
 	{
 		return obj;

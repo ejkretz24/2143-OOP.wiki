@@ -10,7 +10,7 @@ Accessible inside and outside of the class
 private: 
 ``` 
 Only accessible within the class
-cpp``` 
+```cpp
 protected: 
 ``` 
 Can't be accessed from outside of the class but can be accessed by inherited classes.

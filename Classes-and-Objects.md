@@ -9,8 +9,29 @@ Ex:
 class recipe{
 int obj = 1;
 recipe();
+}
+
+int main()
+{
+  return 0;
+}
 ```
 
 ##Objects
 
 An object is an instance of a class. A class does not exist in memory until it is instantiated somewhere in the code. When the object is instantiated, the recipe is being "cooked" based on the recipe (class definition).
+
+Ex:
+```ruby
+class recipe{
+int obj = 1;
+recipe();
+}
+
+int main()
+{
+  //Instantiating the object
+  recipe obj1;
+  return 0;
+}
+```

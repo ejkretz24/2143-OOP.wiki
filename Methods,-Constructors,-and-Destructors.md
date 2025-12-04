@@ -27,3 +27,47 @@ public:
 	};
 };
 ```
+
+## Constructors
+
+Constructors are utilized to set variables and run different operations as soon as the object is instantiated. In order for a constructor to be defined, it has to be named the same as the class.
+
+Ex:
+
+```cpp
+class recipe {
+
+private:
+	int obj;
+
+public:
+
+	recipe() {
+	
+		obj = 0;
+	};
+}
+```
+
+This example automatically sets the integer obj to 0 upon class creation and does not require anything to be passed through. However, we can also utilize parametrized constructors, to set things to specifically what we want when they are called.
+
+Ex:
+```cpp
+class recipe {
+
+private:
+	int obj;
+
+public:
+
+	recipe() {
+	
+		obj = 0;
+	};
+        //This constructor will pass through an integer upon instantization and set obj = to the value.
+	recipe(int val) {
+
+		obj = val;
+	};
+}
+```cpp

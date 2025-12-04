@@ -30,5 +30,7 @@ int main() {
 }
 ```
 
+In this example car inherits and utilizes the function "honk" from the base class.
+
 
 

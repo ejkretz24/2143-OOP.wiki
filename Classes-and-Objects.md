@@ -2,7 +2,7 @@
 
 ## Classes and Instance Variables
 
-A class is a definition to create an object. They contain member variables and member functions. A class acts as a "recipe", for the object, pre-defining what it will consist of. An instance variable is a variable that belongs to a class, and is created when the class is called in main.
+A class is a definition to create an object. They contain member variables and member functions. A class acts as a "recipe", for the object, pre-defining what it will consist of.
 
 Ex:
 ```cpp

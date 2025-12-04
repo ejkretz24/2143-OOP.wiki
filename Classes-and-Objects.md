@@ -6,9 +6,9 @@ A class is a definition to create an object. They contain member variables and m
 
 Ex:
 ```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
+class recipe{
+int obj = 1;
+recipe();
 ```
 
 ##Objects

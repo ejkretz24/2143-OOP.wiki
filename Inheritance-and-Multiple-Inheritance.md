@@ -8,25 +8,22 @@ Ex:
 
 ```cpp
 // Base class
-class Vehicle {
-  public:
-    string brand = "Ford";
-    void honk() {
-      cout << "Tuut, tuut! \n" ;
+class baseClass {
+public:
+    void function1() 
+    {
+        cout << "First base class \n";
     }
 };
 
-// Derived class
-class Car: public Vehicle {
-  public:
-    string model = "Mustang";
-};
+
+//Derived class
+class derivedClass : public baseClass{};
 
 int main() {
-  Car myCar;
-  myCar.honk();
-  cout << myCar.brand + " " + myCar.model;
-  return 0;
+    derivedClass obj;
+	obj.function1(); // Calls function from baseClass
+    return 0;
 }
 ```
 
@@ -72,4 +69,4 @@ int main() {
     return 0;
 }
 
-``
+```

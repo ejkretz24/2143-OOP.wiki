@@ -24,7 +24,8 @@ int main()
 
   cout << first.obj << " " << second.obj;
   return 0;
-}```
+}
+```
 
 This will output the numbers 1 and 3. Displaying how each instance of the class recipe has their own copy of the integer obj.
 
@@ -54,6 +55,7 @@ int main()
 
 	cout << first.obj << " " << second.obj;
 	return 0;
-}```
+}
+```
 
 This will output the integer 3 twice, since it was the last time the integers data was changed. Displaying how with class variables, the integer is shared between all instances of the class.

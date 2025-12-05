@@ -33,4 +33,4 @@ int main()
 }
 ```
 
-Help link [C++ Friend Keyword](https://www.w3schools.com/cpp/cpp_friend_function.asp)
+Helpful link [C++ Friend Keyword](https://www.w3schools.com/cpp/cpp_friend_function.asp).

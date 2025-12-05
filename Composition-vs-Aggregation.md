@@ -27,4 +27,4 @@ class classTwo {
 	vector <classOne> a;
 };
 ```
-classOne could still exist independently of classTwo, and classTwo acts as te container for classOne.
+classOne could still exist independently of classTwo, and classTwo acts as the container for classOne.

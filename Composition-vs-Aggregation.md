@@ -28,3 +28,5 @@ class classTwo {
 };
 ```
 classOne could still exist independently of classTwo, and classTwo acts as the container for classOne.
+
+Helpful link [Association, Composition, and Aggregation](https://medium.com/design-bootcamp/association-composition-and-aggregation-in-c-3ca70336e992).

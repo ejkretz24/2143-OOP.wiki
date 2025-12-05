@@ -51,3 +51,5 @@ public:
 	virtual void methodTwo() = 0;
 };
 ```
+
+Helpful link [Pure Virtual](https://www.geeksforgeeks.org/cpp/pure-virtual-functions-and-abstract-classes/).

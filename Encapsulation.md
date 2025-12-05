@@ -14,3 +14,5 @@ Only accessible within the class
 protected: 
 ``` 
 Can't be accessed from outside of the class but can be accessed by inherited classes.
+
+Helpful link [Encapsulation](https://www.geeksforgeeks.org/cpp/encapsulation-in-cpp/).

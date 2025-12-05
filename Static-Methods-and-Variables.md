@@ -70,3 +70,5 @@ int main()
 ```
 
 This section of code will output the number three twice, despite each instance being changed to different numbers.
+
+Helpful link [Static Members](https://www.geeksforgeeks.org/cpp/static-member-function-in-cpp/).

@@ -94,4 +94,4 @@ public:
         ~recipe(){};
 }
 ```
-Helpful links [Methods[(https://www.w3schools.com/cpp/cpp_class_methods.asp), [Constructors](https://www.w3schools.com/cpp/cpp_constructors.asp) and [Destructors](https://www.geeksforgeeks.org/cpp/destructors-c/).
+Helpful links [Methods](https://www.w3schools.com/cpp/cpp_class_methods.asp), [Constructors](https://www.w3schools.com/cpp/cpp_constructors.asp) and [Destructors](https://www.geeksforgeeks.org/cpp/destructors-c/).
